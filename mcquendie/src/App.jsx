@@ -1,7 +1,7 @@
 import { forwardRef, useEffect, useState, useRef, useCallback } from 'react'
 import './App.css'
-import { FaLinkedin, FaGithub, FaInstagram, FaTwitter, FaFacebook, FaWhatsapp, FaPaintBrush, FaLaptopCode, FaFileAlt } from 'react-icons/fa'
-import { SiTiktok, SiThreads } from 'react-icons/si'
+import { FaLinkedin, FaGithub, FaInstagram, FaFacebook, FaWhatsapp, FaPaintBrush, FaLaptopCode, FaFileAlt } from 'react-icons/fa'
+import { SiLinktree, SiTiktok, SiThreads } from 'react-icons/si'
 import useEmblaCarousel from 'embla-carousel-react'
 import digilabImg from './assets/digilab.png'
 import greenyImg from './assets/greeny.png'
@@ -661,11 +661,11 @@ function Contact() {
   const btn1 = useMagnetic()
   const btn2 = useMagnetic()
   const socials = [
-    { name: 'LinkedIn',  cls: 'linkedin',  url: 'https://www.linkedin.com/in/mcquendie-obodos-0536883aa/', icon: <FaLinkedin size={22} /> },
+    { name: 'LinkedIn',  cls: 'linkedin',  url: 'https://www.linkedin.com/in/mcquendie-obodos', icon: <FaLinkedin size={22} /> },
     { name: 'Email',     cls: 'email',     url: 'mailto:obodosmcquendie@gmail.com',                           icon: <FaGithub size={22} /> },
     { name: 'TikTok',   cls: 'tiktok',    url: 'https://www.tiktok.com/@mcquendie_?_t=ZM-8xchTobGSxk&_r=1', icon: <SiTiktok size={22} /> },
     { name: 'Instagram', cls: 'instagram', url: 'https://www.instagram.com/mcquendie_?igsh=MTIveTh3cHhpa2VyaA==', icon: <FaInstagram size={22} /> },
-    { name: 'X',         cls: 'x',         url: 'https://x.com/Mcquendie',                                    icon: <FaTwitter size={22} /> },
+    { name: 'Linktree',  cls: 'linktree',  url: 'https://linktr.ee/McQuendie',                                icon: <SiLinktree size={22} /> },
     { name: 'Facebook',  cls: 'facebook',  url: 'https://www.facebook.com/mcquendie.obodos?rdid=CD2DsSKwCykU5hoo&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1GrENVQY8S%2F#', icon: <FaFacebook size={22} /> },
     { name: 'Threads',   cls: 'threads',   url: 'https://www.threads.com/@mcquendie_',                        icon: <SiThreads size={22} /> },
     { name: 'WhatsApp',  cls: 'whatsapp',  url: 'https://wa.me/message/PR6PLI5D6K4MJ1',                       icon: <FaWhatsapp size={22} /> },
