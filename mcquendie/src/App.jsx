@@ -428,7 +428,7 @@ function ProjectCard({ project, index }) {
     <article ref={cardRef} className="project card reveal" style={{ '--stagger-index': index }}>
       <div className="card-shine" />
       <div className="project-img-wrap">
-        <img loading="lazy" src={project.img} alt={project.title} onError={e => { e.currentTarget.style.background = '#f6f4ef' }} />
+        <img loading="lazy" src={project.img} alt={`${project.title} project preview: ${project.desc}`} onError={e => { e.currentTarget.style.background = '#f6f4ef' }} />
       </div>
       <div className="meta">
         <h3>{project.title}</h3>
@@ -513,7 +513,7 @@ function Hero({ active }) {
 
       <div className="hero-right">
         <div ref={portraitRef} className="portrait reveal" style={{ width: '100%', maxWidth: 420, '--stagger-index': 2 }}>
-          <img loading="eager" src={portraitImg} alt="Mcquendie Obodos" style={{ width: '100%', borderRadius: 16, boxShadow: '0 10px 30px rgba(0,0,0,0.08)' }} />
+          <img loading="eager" src={portraitImg} alt="Portrait of Mcquendie Obodos, web developer and designer" style={{ width: '100%', borderRadius: 16, boxShadow: '0 10px 30px rgba(0,0,0,0.08)' }} />
         </div>
       </div>
 
