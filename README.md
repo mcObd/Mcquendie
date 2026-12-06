@@ -79,7 +79,7 @@ This project is configured for Vercel with `vercel.json` targeting the nested `m
 ### Hosting
 - Site is hosted on **Vercel**.
 - `www.mcquendie.com` is the primary domain; `mcquendie.com` redirects to it (308).
-- `mcquendie.vercel.app` is kept as a backup and redirects to the main domain.
+- The Vercel deployment alias redirects to the main domain.
 - SSL is issued automatically by Vercel.
 
 ### DNS (managed on Cloudflare, free plan)
