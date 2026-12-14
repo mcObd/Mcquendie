@@ -7,6 +7,7 @@ import digilabImg from './assets/digilab.png'
 import greenyImg from './assets/greeny.png'
 import polysiteImg from './assets/polysite.png'
 import portraitImg from './assets/mcquendie_picture.jpg'
+import logoImg from './assets/McQuendie Logo Identity.png'
 import resumePdf from './assets/Mcquendie_Obodos_Resume.pdf'
 import html5Img from './assets/html5.jpg'
 import css3Img from './assets/css3.jpg'
@@ -457,7 +458,7 @@ function Nav({ scrolled, activeSection, onNavigate, onOpenPrivacy }) {
   return (
     <nav className={`nav container${scrolled ? ' scrolled' : ''}`}>
       <div className="brand-wrap">
-        <img className="nav-logo" src="/favicon.svg" alt="MCQ, Mcquendie Obodos logo" width="38" height="38" />
+        <img className="nav-logo" src={logoImg} alt="MCQ, Mcquendie Obodos logo" width="38" height="38" />
       </div>
       <div className="links" aria-hidden={open ? 'false' : 'true'}>
         {[['about','About'],['services','Services'],['work','Work'],['contact','Contact'],['privacy','Privacy']].map(([id, label]) => (
