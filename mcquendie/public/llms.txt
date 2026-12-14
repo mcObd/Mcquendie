@@ -1,0 +1,19 @@
+﻿Mcquendie Obodos is a web developer and UI/UX designer based in Lagos, Nigeria. He builds fast, responsive interfaces, polished web experiences, and conversion focused copy.
+
+Main sections:
+- Home: https://www.mcquendie.com/#home
+- About: https://www.mcquendie.com/#about
+- Services: https://www.mcquendie.com/#services
+- Work: https://www.mcquendie.com/#work
+- Contact: https://www.mcquendie.com/#contact
+- Email: mailto:obodosmcquendie@gmail.com
+
+Profiles:
+- LinkedIn: https://www.linkedin.com/in/mcquendie-obodos
+- GitHub: https://github.com/mcObd
+- Instagram: https://www.instagram.com/mcquendie_
+- TikTok: https://www.tiktok.com/@mcquendie_
+- Facebook: https://www.facebook.com/mcquendie.obodos
+- Threads: https://www.threads.com/@mcquendie_
+- Linktree: https://linktr.ee/McQuendie
+- WhatsApp: https://wa.me/message/PR6PLI5D6K4MJ1
